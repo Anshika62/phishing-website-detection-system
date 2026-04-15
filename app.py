@@ -2,6 +2,8 @@ from flask import Flask, render_template, request
 import pickle
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
